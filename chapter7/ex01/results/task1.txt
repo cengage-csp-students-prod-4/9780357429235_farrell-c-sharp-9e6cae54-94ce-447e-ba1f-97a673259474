@@ -8,10 +8,10 @@ Reason:
        WriteLine("Email: csharpcompany@csharp.com");
        WriteLine("On the Web at www.csharpcompanyforyou.com");
    ` was found in the program.None
-Timestamp: 2026-12-08 01:19:58.939442
+Timestamp: 2026-12-08 01:22:20.159895
 
 Status: PASSED!
 Check: 3
 Test: Three instances of the contact information fields are present in the programs output
 Reason: None
-Timestamp: 2026-12-08 01:19:58.957619
+Timestamp: 2026-12-08 01:22:20.178090
