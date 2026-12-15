@@ -3,10 +3,10 @@ Status: PASSED!
 Check: 1
 Test: The `Job` class determines if two `Job` objects are equal
 Reason: None
-Timestamp: 2026-12-15 02:00:58.098308
+Timestamp: 2026-12-15 02:03:01.014008
 
 Status: PASSED!
 Check: 2
 Test: The `Job` class determines if two `Job` objects are not equal
 Reason: None
-Timestamp: 2026-12-15 02:00:58.098584
+Timestamp: 2026-12-15 02:03:01.014223
