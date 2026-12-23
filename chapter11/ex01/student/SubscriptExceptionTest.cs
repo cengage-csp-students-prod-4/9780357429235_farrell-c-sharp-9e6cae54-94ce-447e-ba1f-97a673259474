@@ -11,22 +11,24 @@ class SubscriptExceptionTest
 
         int subscript;
 
-        try
+        while (true)
         {
-            while (true)
+            Write("Enter a subscript or 99 to quit: ");
+
+            if (!int.TryParse(ReadLine(), out subscript))
+                break;
+
+            if (subscript == 99)
+                break;
+
+            try
             {
-                Write("Enter a subscript or 99 to quit: ");
-                subscript = Convert.ToInt32(ReadLine());
-
-                if (subscript == 99)
-                    break;
-
                 WriteLine(numbers[subscript]);
             }
-        }
-        catch (IndexOutOfRangeException)
-        {
-            WriteLine("Index was outside the bounds of the array.");
+            catch (IndexOutOfRangeException)
+            {
+                WriteLine("Index was outside the bounds of the array.");
+            }
         }
     }
 }
