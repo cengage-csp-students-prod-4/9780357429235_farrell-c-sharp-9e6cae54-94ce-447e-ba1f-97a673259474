@@ -1,0 +1,11 @@
+
+Status: FAILED!
+Check: 1
+Test: Valid array index test
+Reason: Unable to find '['67.5', '14.6', '20.3']' in the program's output.
+Enter a subscript or 99 to quit: 6.6
+Enter a subscript or 99 to quit: 8.8
+Enter a subscript or 99 to quit: 1.1
+Enter a subscript or 99 to quit: .
+Error : AssertionError - Unable to find a number close enough to 67.5 (+/-0.00) in the program's output.
+Timestamp: 2026-12-23 01:48:25.187206
